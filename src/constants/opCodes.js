@@ -1,0 +1,9 @@
+export const OP = {
+  MOVE: 1,
+  STATE: 2,
+  ERROR: 3,
+  ROOM_CREATED: 4,
+  MATCH_START: 5,
+  MATCH_END: 6,
+  RECONNECT_WINDOW: 7,
+}
